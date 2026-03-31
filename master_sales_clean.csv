@@ -1,0 +1,321 @@
+order_id,customer_id,product_id,sales_amount,sale_date,discount_percent,customer_name,name,address,postal_code,product_name,category,price,outlier_flag
+ORD-1280,47A225A7,P-13,2867.78,2025-05-14,0.0,Robert Potts,Unknown Customer,Unknown,N/A,Technology Decade,Home,325.66,False
+ORD-1004,1617,P-7,4642.99,2026-01-24,0.0,Aaron Jones,Unknown Customer,Unknown,N/A,Wear Popular,Other,467.85,False
+ORD-1023,1730,P-22,402179.0,2025-10-03,5.0,Vanessa Schmidt,Unknown Customer,Unknown,N/A,Explain Matter,Other,123.05,False
+ORD-1046,1E8F812D,P-1,1074.97,2025-05-25,15.0,Unknown,Unknown Customer,Unknown,N/A,School Artist,Other,355.26,False
+ORD-1382,1100,P-49,317240.0,2025-08-18,0.0,Unknown,Unknown Customer,Unknown,N/A,It Physical,Home,419.03,False
+ORD-1458,DB1E29DD,P-6,3212.91,2025-08-16,5.0,Randall Cowan,Unknown Customer,Unknown,N/A,Fill Business,Sports,65.0,False
+ORD-1369,1294,P-39,1569.12,2026-03-24,15.0,Monica Yates,Unknown Customer,Unknown,N/A,Skill Find,Electronics,452.81,False
+ORD-1093,C6EF47C6,P-23,3991.18,2026-01-19,10.0,Anna Davis,Unknown Customer,Unknown,N/A,Foot Into,Sports,36.18,False
+ORD-1288,C4C8FC45,P-6,4969.65,2026-02-02,0.0,Andrea Scott,Unknown Customer,Unknown,N/A,Fill Business,Sports,65.0,False
+ORD-1461,E36D0E52,P-37,339090.0,2025-07-30,5.0,Barbara Taylor,Unknown Customer,Unknown,N/A,Especially Start,Other,27.67,False
+ORD-1122,314F1343,P-31,4520.83,2025-09-27,15.0,Paula Gordon,Unknown Customer,Unknown,N/A,Individual Coach,Other,231.89,False
+ORD-1494,3EF26E9B,P-24,281167.0,2025-04-30,15.0,Michael Tyler,Unknown Customer,Unknown,N/A,Charge At,Other,323.49,False
+ORD-1054,1006,P-26,166776.0,2025-10-07,10.0,Larry Chandler,Unknown Customer,Unknown,N/A,However Step,Sports,483.45,False
+ORD-1456,37625DE9,P-43,295069.0,2025-10-28,0.0,Matthew Jones,Unknown Customer,Unknown,N/A,Culture Hold,Electronics,61.52,False
+ORD-1159,CC4DB643,P-36,2045.87,2025-08-20,0.0,Donald Nelson,Unknown Customer,Unknown,N/A,Opportunity Full,Electronics,238.25,False
+ORD-1031,7850EB46,P-9,1191.49,2025-04-28,10.0,Frank Martinez,Unknown Customer,Unknown,N/A,Much Music,Home,203.3,False
+ORD-1295,834735B0,P-15,488970.0,2026-03-30,0.0,Eric Guzman,Unknown Customer,Unknown,N/A,Six Enter,Sports,332.06,False
+ORD-1275,1E093D30,P-18,427.15,2025-11-22,5.0,Christina Mckay,Unknown Customer,Unknown,N/A,Reflect Brother,Home,245.82,False
+ORD-1081,E69ED8BC,P-31,225585.0,2025-04-12,0.0,Anthony Gallegos,Unknown Customer,Unknown,N/A,Individual Coach,Other,231.89,False
+ORD-1303,8480C72D,P-10,86429.0,2025-11-14,0.0,Unknown,Unknown Customer,Unknown,N/A,Data Despite,Electronics,185.85,False
+ORD-1247,5E170C9B,P-3,110191.0,2026-02-27,0.0,Shelia Cox,Unknown Customer,Unknown,N/A,Buy Agency,Sports,422.8,False
+ORD-1043,51B21DA9,P-12,20532.0,2026-03-29,0.0,Kim Baker,Unknown Customer,Unknown,N/A,Case Your,Sports,381.42,False
+ORD-1283,0FF14F72,P-28,498319.0,2025-08-16,10.0,Michael Barajas,Unknown Customer,Unknown,N/A,President Loss,Electronics,172.17,False
+ORD-1329,2000,P-19,1327.98,2026-03-28,10.0,Rachel Barnett,Unknown Customer,Unknown,N/A,Social Anything,Sports,368.99,False
+ORD-1251,4429744C,P-2,474.34,2026-04-01,0.0,Cheyenne Smith,Unknown Customer,Unknown,N/A,Hard Series,Sports,241.68,False
+ORD-1404,8B1A5472,P-38,1625.62,2025-07-31,0.0,Jacob Wilson Sr.,Unknown Customer,Unknown,N/A,Reality Question,Clothing,12.11,False
+ORD-1438,ED4B915F,P-4,326420.0,2025-07-15,0.0,David Guerra,Unknown Customer,Unknown,N/A,Some Job,Electronics,272.36,False
+ORD-1124,5799718F,P-27,960.15,2025-12-09,15.0,Joy Fisher,Unknown Customer,Unknown,N/A,Company Tonight,Electronics,23.34,False
+ORD-1117,1888,P-45,443890.0,2026-03-22,0.0,Gabriel Garza,Amber Smith,"2204 Lopez Via Suite 684, North Gailborough, In 40482",43991.0,Large Task,Clothing,36.24,False
+ORD-1166,BAFDA364,P-1,1466.32,2025-05-03,5.0,Katrina Taylor,Unknown Customer,Unknown,N/A,School Artist,Other,355.26,False
+ORD-1424,20044625,P-19,2742.98,2025-05-07,15.0,Curtis Barber,Unknown Customer,Unknown,N/A,Social Anything,Sports,368.99,False
+ORD-1197,85C3B054,P-49,275379.0,2025-09-09,5.0,Jacqueline Ruiz,Unknown Customer,Unknown,N/A,It Physical,Home,419.03,False
+ORD-1338,1532,P-18,311776.0,2025-10-07,0.0,Peter Ochoa,Unknown Customer,Unknown,N/A,Reflect Brother,Home,245.82,False
+ORD-1164,71CFB69C,P-33,762.8,2025-10-17,10.0,Tonya Fisher,Unknown Customer,Unknown,N/A,Season Station,Other,120.33,False
+ORD-1203,1982,P-26,2300.4,2026-03-25,0.0,Melissa Grant,Unknown Customer,Unknown,N/A,However Step,Sports,483.45,False
+ORD-1069,D46A24E3,P-29,87156.0,2025-11-11,10.0,Taylor May,Unknown Customer,Unknown,N/A,If Hospital,Electronics,205.73,False
+ORD-1082,1927,P-33,74527.0,2025-08-05,15.0,Patricia Thomas,Unknown Customer,Unknown,N/A,Season Station,Other,120.33,False
+ORD-1255,8C547A2B,P-36,2400.36,2025-05-14,0.0,Lance Moran Sr.,Unknown Customer,Unknown,N/A,Opportunity Full,Electronics,238.25,False
+ORD-1420,0EE845EE,P-26,4645.09,2026-11-01,15.0,Raymond Anderson,Unknown Customer,Unknown,N/A,However Step,Sports,483.45,False
+ORD-1073,F7083686,P-44,3471.37,2025-12-26,5.0,Unknown,Unknown Customer,Unknown,N/A,Night Far,Other,400.59,False
+ORD-1039,7618C746,P-8,2657.72,2025-07-17,5.0,Ashley Johnson,Unknown Customer,Unknown,N/A,Still Get,Home,170.05,False
+ORD-1180,E6632C25,P-23,243944.0,2025-01-07,5.0,Laura Nelson,Unknown Customer,Unknown,N/A,Foot Into,Sports,36.18,False
+ORD-1216,1650,P-35,347023.0,2026-02-16,15.0,Cindy Carney,Unknown Customer,Unknown,N/A,Article Mr,Clothing,247.0,False
+ORD-1310,907B6BD6,P-45,275068.0,2025-05-28,5.0,Maurice Marsh,Unknown Customer,Unknown,N/A,Large Task,Clothing,36.24,False
+ORD-1276,F8719B11,P-49,370133.0,2025-01-10,0.0,Tina Ward,Unknown Customer,Unknown,N/A,It Physical,Home,419.03,False
+ORD-1421,2E570377,P-44,315518.0,2025-06-10,0.0,Unknown,Unknown Customer,Unknown,N/A,Night Far,Other,400.59,False
+ORD-1327,1547,P-40,25245.0,2025-06-07,0.0,Unknown,Unknown Customer,Unknown,N/A,Player Sense,Electronics,230.81,False
+ORD-1439,CDF420CD,P-16,239.45,2025-05-26,0.0,Laura Alvarado,Unknown Customer,Unknown,N/A,Kitchen Begin,Home,349.46,False
+ORD-1482,1501F07C,P-46,158024.0,2025-07-09,15.0,Stacy Mccoy,Unknown Customer,Unknown,N/A,Population End,Clothing,215.97,False
+ORD-1021,1F8794A4,P-30,460660.0,2025-08-20,15.0,Bradley Rodriguez,Unknown Customer,Unknown,N/A,Probably Certainly,Clothing,404.52,False
+ORD-1385,A5501182,P-1,287458.0,2025-05-21,0.0,Gregory Stevens,Unknown Customer,Unknown,N/A,School Artist,Other,355.26,False
+ORD-1454,1347,P-30,199966.0,2025-05-24,10.0,Jared Jackson,Unknown Customer,Unknown,N/A,Probably Certainly,Clothing,404.52,False
+ORD-1407,1367,P-24,2159.13,2025-09-20,5.0,Kathy Rice,Unknown Customer,Unknown,N/A,Charge At,Other,323.49,False
+ORD-1400,C900E60A,P-22,3120.06,2026-01-16,0.0,Stacy Gonzalez,Unknown Customer,Unknown,N/A,Explain Matter,Other,123.05,False
+ORD-1387,1736,P-29,273630.0,2025-11-11,5.0,Michael Pittman,Unknown Customer,Unknown,N/A,If Hospital,Electronics,205.73,False
+ORD-1334,2AA37F56,P-38,327015.0,2025-05-10,5.0,Kayla Ray,Unknown Customer,Unknown,N/A,Reality Question,Clothing,12.11,False
+ORD-1367,0BDE6FF9,P-27,54374.0,2026-01-15,15.0,Stephen Anderson,Unknown Customer,Unknown,N/A,Company Tonight,Electronics,23.34,False
+ORD-1169,2053F908,P-4,253958.0,2025-05-15,0.0,William Owens,Unknown Customer,Unknown,N/A,Some Job,Electronics,272.36,False
+ORD-1151,1554,P-3,179983.0,2026-02-16,0.0,Alexandra Perry,Unknown Customer,Unknown,N/A,Buy Agency,Sports,422.8,False
+ORD-1350,1889,P-15,68058.0,2026-01-02,10.0,Laura Nguyen,Unknown Customer,Unknown,N/A,Six Enter,Sports,332.06,False
+ORD-1141,E5B5DF8F,P-18,131312.0,2026-03-02,5.0,Andrew Roberts,Unknown Customer,Unknown,N/A,Reflect Brother,Home,245.82,False
+ORD-1027,7E40CB45,P-42,50111.0,2025-07-09,5.0,Brenda Dorsey,Unknown Customer,Unknown,N/A,Human Mind,Electronics,409.81,False
+ORD-1467,81FF025F,P-17,387707.0,2025-12-01,15.0,Michelle Irwin,Unknown Customer,Unknown,N/A,Surface Study,Electronics,317.16,False
+ORD-1331,1366,P-29,4775.89,2025-11-10,10.0,George Randolph,Unknown Customer,Unknown,N/A,If Hospital,Electronics,205.73,False
+ORD-1281,1473,P-7,4021.44,2025-07-05,5.0,Christian Davis Jr.,Unknown Customer,Unknown,N/A,Wear Popular,Other,467.85,False
+ORD-1346,1751,P-16,113907.0,2026-02-28,0.0,Susan Hernandez,Unknown Customer,Unknown,N/A,Kitchen Begin,Home,349.46,False
+ORD-1175,AF3A59D2,P-37,446530.0,2025-12-07,5.0,Christina Boyd,Unknown Customer,Unknown,N/A,Especially Start,Other,27.67,False
+ORD-1040,C71C58DE,P-25,3102.35,2025-12-24,15.0,Bobby Matthews,Unknown Customer,Unknown,N/A,Us Plant,Sports,269.3,False
+ORD-1441,1122,P-37,123861.0,2026-09-03,0.0,Miguel James,Unknown Customer,Unknown,N/A,Especially Start,Other,27.67,False
+ORD-1167,AEB27EE6,P-12,101197.0,2025-01-04,0.0,Kimberly Davis Sr.,Unknown Customer,Unknown,N/A,Case Your,Sports,381.42,False
+ORD-1071,1574,P-35,132108.0,2025-06-20,5.0,Kirsten Stout,Michelle Dyer,"61979 Martinez Mission Apt. 791, Port Joshua, Ri 24467",N/A,Article Mr,Clothing,247.0,False
+ORD-1336,DEB18C3E,P-11,3238.53,2025-10-20,15.0,Karen Garrett,Unknown Customer,Unknown,N/A,Rise Population,Home,44.83,False
+ORD-1434,1921,P-20,254054.0,2025-11-09,0.0,Dr. Ray Davis MD,Unknown Customer,Unknown,N/A,Car Decision,Clothing,22.67,False
+ORD-1215,B00C1459,P-25,338982.0,2026-10-03,0.0,Taylor Holt,Unknown Customer,Unknown,N/A,Us Plant,Sports,269.3,False
+ORD-1007,DCBC693C,P-19,284323.0,2025-11-21,15.0,Matthew Nguyen,Unknown Customer,Unknown,N/A,Social Anything,Sports,368.99,False
+ORD-1282,1573,P-28,4792.73,2025-07-05,15.0,Timothy Allen,Unknown Customer,Unknown,N/A,President Loss,Electronics,172.17,False
+ORD-1351,61B17F59,P-42,1799.78,2026-01-18,15.0,William Kelly,Unknown Customer,Unknown,N/A,Human Mind,Electronics,409.81,False
+ORD-1298,D1288651,P-23,155806.0,2026-09-02,0.0,William Chase,Unknown Customer,Unknown,N/A,Foot Into,Sports,36.18,False
+ORD-1395,C9E15EF1,P-44,3006.05,2025-03-31,10.0,Justin Gillespie,Unknown Customer,Unknown,N/A,Night Far,Other,400.59,False
+ORD-1262,29D991E3,P-30,50206.0,2025-05-30,5.0,Mary Holden,Unknown Customer,Unknown,N/A,Probably Certainly,Clothing,404.52,False
+ORD-1150,1770,P-40,265719.0,2025-11-25,0.0,Jessica Chen,Unknown Customer,Unknown,N/A,Player Sense,Electronics,230.81,False
+ORD-1006,8853FFB3,P-21,66859.0,2026-02-28,5.0,Mr. Henry Mason MD,Unknown Customer,Unknown,N/A,Less Realize,Electronics,361.27,False
+ORD-1259,650026CD,P-38,277604.0,2025-08-11,0.0,Randall Mendoza Jr.,Unknown Customer,Unknown,N/A,Reality Question,Clothing,12.11,False
+ORD-1160,1312,P-8,92339.0,2026-02-28,5.0,Paul Rojas,Unknown Customer,Unknown,N/A,Still Get,Home,170.05,False
+ORD-1313,55A0A1AB,P-26,495317.0,2025-08-16,0.0,Bobby Cisneros,Unknown Customer,Unknown,N/A,However Step,Sports,483.45,False
+ORD-1277,59B6EC3F,P-4,946.04,2026-05-02,0.0,Randy Stewart,Unknown Customer,Unknown,N/A,Some Job,Electronics,272.36,False
+ORD-1459,1224,P-18,2184.82,2025-09-10,15.0,Christopher Jackson,Unknown Customer,Unknown,N/A,Reflect Brother,Home,245.82,False
+ORD-1194,8D406B82,P-40,15379.0,2025-02-12,5.0,Stephanie Payne,Unknown Customer,Unknown,N/A,Player Sense,Electronics,230.81,False
+ORD-1085,5EED94EE,P-13,63967.0,2025-10-11,5.0,Megan Curry,Unknown Customer,Unknown,N/A,Technology Decade,Home,325.66,False
+ORD-1177,DCCED098,P-42,307237.0,2025-11-30,10.0,Gregory Hayes,Unknown Customer,Unknown,N/A,Human Mind,Electronics,409.81,False
+ORD-1144,B739BB8E,P-33,264202.0,2026-03-25,5.0,Mary Jones,Unknown Customer,Unknown,N/A,Season Station,Other,120.33,False
+ORD-1324,8782B8AA,P-33,244777.0,2025-11-12,0.0,Jessica Moore,Unknown Customer,Unknown,N/A,Season Station,Other,120.33,False
+ORD-1315,CB123C2D,P-18,173.25,2025-10-28,10.0,Amy Kent,Unknown Customer,Unknown,N/A,Reflect Brother,Home,245.82,False
+ORD-1002,86BB622A,P-26,269039.0,2025-07-17,10.0,Brett Browning,Unknown Customer,Unknown,N/A,However Step,Sports,483.45,False
+ORD-1339,0FE00B56,P-42,490428.0,2026-03-16,0.0,Dr. Michael Montoya,Unknown Customer,Unknown,N/A,Human Mind,Electronics,409.81,False
+ORD-1154,D38AEB7D,P-37,2755.3,2025-05-30,5.0,Dana Jones,Unknown Customer,Unknown,N/A,Especially Start,Other,27.67,False
+ORD-1491,B7237881,P-21,87927.0,2025-07-15,10.0,Eric Smith DVM,Unknown Customer,Unknown,N/A,Less Realize,Electronics,361.27,False
+ORD-1348,8D8F9752,P-6,263228.0,2026-02-03,0.0,Jimmy Lee,Unknown Customer,Unknown,N/A,Fill Business,Sports,65.0,False
+ORD-1487,AC561CA5,P-44,155899.0,2025-11-02,0.0,Valerie Cohen,Unknown Customer,Unknown,N/A,Night Far,Other,400.59,False
+ORD-1422,012368D6,P-46,169629.0,2026-03-16,0.0,Jamie Reid,Unknown Customer,Unknown,N/A,Population End,Clothing,215.97,False
+ORD-1286,BBF95076,P-49,445822.0,2025-07-25,0.0,Thomas Klein,Unknown Customer,Unknown,N/A,It Physical,Home,419.03,False
+ORD-1070,824F3219,P-6,378135.0,2025-06-13,15.0,Amber Oliver,Unknown Customer,Unknown,N/A,Fill Business,Sports,65.0,False
+ORD-1460,88A6FD42,P-43,17418.0,2025-04-18,0.0,Adam Davis,Unknown Customer,Unknown,N/A,Culture Hold,Electronics,61.52,False
+ORD-1047,7DA1E9C8,P-13,267.17,2026-12-02,0.0,Oscar Miller,Unknown Customer,Unknown,N/A,Technology Decade,Home,325.66,False
+ORD-1377,782A0238,P-23,430663.0,2026-02-06,5.0,Jessica Fisher,Unknown Customer,Unknown,N/A,Foot Into,Sports,36.18,False
+ORD-1098,CAD28A17,P-18,2794.85,2025-08-29,10.0,Travis James,Unknown Customer,Unknown,N/A,Reflect Brother,Home,245.82,False
+ORD-1363,1869,P-22,324337.0,2025-12-22,5.0,Jon Cooper,Unknown Customer,Unknown,N/A,Explain Matter,Other,123.05,False
+ORD-1429,5F5F8DB7,P-12,88874.0,2025-10-07,0.0,Unknown,Unknown Customer,Unknown,N/A,Case Your,Sports,381.42,False
+ORD-1462,C85862D9,P-3,155158.0,2026-10-02,0.0,Cody Martinez,Unknown Customer,Unknown,N/A,Buy Agency,Sports,422.8,False
+ORD-1032,61A7986A,P-50,181657.0,2025-12-04,0.0,Unknown,Unknown Customer,Unknown,N/A,Election Nation,Clothing,383.29,False
+ORD-1290,6FA377EF,P-49,4824.51,2025-12-11,10.0,Charles Cervantes,Unknown Customer,Unknown,N/A,It Physical,Home,419.03,False
+ORD-1049,1174,P-41,1466.14,2025-06-19,15.0,Richard Thomas,Unknown Customer,Unknown,N/A,Line Economic,Clothing,418.5,False
+ORD-1072,AD5EACCA,P-15,430210.0,2026-03-27,0.0,Rose Sandoval,Unknown Customer,Unknown,N/A,Six Enter,Sports,332.06,False
+ORD-1092,764B06BE,P-26,300079.0,2026-01-12,10.0,Aaron Conner,Unknown Customer,Unknown,N/A,However Step,Sports,483.45,False
+ORD-1490,A8ECF09A,P-45,454794.0,2025-06-02,10.0,Gregory Cervantes,Unknown Customer,Unknown,N/A,Large Task,Clothing,36.24,False
+ORD-1360,3CC24B22,P-50,56349.0,2025-08-30,0.0,Mandy Ochoa,Unknown Customer,Unknown,N/A,Election Nation,Clothing,383.29,False
+ORD-1390,1407,P-22,485275.0,2025-10-24,0.0,Eric Barnes,Unknown Customer,Unknown,N/A,Explain Matter,Other,123.05,False
+ORD-1045,8E47C082,P-15,268041.0,2025-12-22,5.0,Gabrielle Nguyen,Unknown Customer,Unknown,N/A,Six Enter,Sports,332.06,False
+ORD-1026,F5821C8D,P-24,2777.16,2025-12-28,10.0,Tracy Gross,Unknown Customer,Unknown,N/A,Charge At,Other,323.49,False
+ORD-1198,02F89E6C,P-17,3739.11,2026-01-30,0.0,Timothy Clark,Unknown Customer,Unknown,N/A,Surface Study,Electronics,317.16,False
+ORD-1430,2CB6E562,P-9,490380.0,2026-01-28,0.0,Cassandra Haynes,Unknown Customer,Unknown,N/A,Much Music,Home,203.3,False
+ORD-1103,AF4C28A0,P-22,358752.0,2025-07-28,0.0,Krista Price,Unknown Customer,Unknown,N/A,Explain Matter,Other,123.05,False
+ORD-1260,7DA43912,P-3,148921.0,2025-12-16,0.0,Crystal Walls,Unknown Customer,Unknown,N/A,Buy Agency,Sports,422.8,False
+ORD-1356,E4F9C0CA,P-11,52753.0,2026-03-22,15.0,Tara Sawyer,Unknown Customer,Unknown,N/A,Rise Population,Home,44.83,False
+ORD-1443,F5582BC1,P-45,4331.73,2025-08-19,15.0,Catherine Williams,Unknown Customer,Unknown,N/A,Large Task,Clothing,36.24,False
+ORD-1184,1750,P-22,439065.0,2025-06-07,0.0,Amy Rodriguez,Unknown Customer,Unknown,N/A,Explain Matter,Other,123.05,False
+ORD-1372,5E699FD7,P-26,183603.0,2025-07-17,0.0,Julie Brown Jr.,Unknown Customer,Unknown,N/A,However Step,Sports,483.45,False
+ORD-1493,59231727,P-42,247990.0,2025-10-25,15.0,Jane Murphy,Unknown Customer,Unknown,N/A,Human Mind,Electronics,409.81,False
+ORD-1349,F6D2A9D0,P-49,134146.0,2025-06-21,15.0,Unknown,Unknown Customer,Unknown,N/A,It Physical,Home,419.03,False
+ORD-1488,F12397AE,P-5,93.28,2025-09-17,0.0,John Curtis,Unknown Customer,Unknown,N/A,Former Behind,Electronics,195.29,False
+ORD-1234,2A826FB6,P-45,1797.53,2026-02-16,15.0,Brandi Price,Unknown Customer,Unknown,N/A,Large Task,Clothing,36.24,False
+ORD-1344,1B648557,P-28,266435.0,2025-07-30,10.0,Kelly Singleton,Unknown Customer,Unknown,N/A,President Loss,Electronics,172.17,False
+ORD-1121,1497,P-31,107660.0,2025-09-20,15.0,James Moreno,Unknown Customer,Unknown,N/A,Individual Coach,Other,231.89,False
+ORD-1410,AAC7109A,P-6,428438.0,2025-11-20,0.0,Annette Morales,Unknown Customer,Unknown,N/A,Fill Business,Sports,65.0,False
+ORD-1428,1941,P-3,4985.89,2025-08-26,10.0,Zachary Berry,Unknown Customer,Unknown,N/A,Buy Agency,Sports,422.8,False
+ORD-1123,AFB69AEC,P-39,2026.45,2026-02-05,0.0,Alicia Patterson MD,Unknown Customer,Unknown,N/A,Skill Find,Electronics,452.81,False
+ORD-1219,1472,P-12,260.92,2026-03-14,15.0,Amber Russell,Sonya Reid,"1210 Katherine Lakes Suite 906, Melvinfurt, Pa 13023",68161.0,Case Your,Sports,381.42,False
+ORD-1139,1ACDF407,P-28,243345.0,2025-11-27,0.0,Austin Mcdowell Sr.,Unknown Customer,Unknown,N/A,President Loss,Electronics,172.17,False
+ORD-1196,1771,P-18,4770.63,2025-04-11,0.0,Robert Stevens,Unknown Customer,Unknown,N/A,Reflect Brother,Home,245.82,False
+ORD-1343,DB6FA451,P-22,2238.68,2025-08-07,0.0,Carolyn Clark,Unknown Customer,Unknown,N/A,Explain Matter,Other,123.05,False
+ORD-1205,3B0338AF,P-30,1366.45,2026-01-18,5.0,Jamie Foley,Unknown Customer,Unknown,N/A,Probably Certainly,Clothing,404.52,False
+ORD-1044,AE5780BA,P-8,227233.0,2025-04-10,5.0,Shelia Bridges,Unknown Customer,Unknown,N/A,Still Get,Home,170.05,False
+ORD-1464,FAA400D7,P-26,4707.94,2025-08-31,5.0,Teresa Harris,Unknown Customer,Unknown,N/A,However Step,Sports,483.45,False
+ORD-1403,2D11C191,P-1,1421.37,2025-09-15,15.0,Haley Parker,Unknown Customer,Unknown,N/A,School Artist,Other,355.26,False
+ORD-1249,89939EC9,P-12,1573.94,2026-01-30,5.0,Ryan Jennings,Unknown Customer,Unknown,N/A,Case Your,Sports,381.42,False
+ORD-1358,F0977DD5,P-37,282240.0,2025-10-28,15.0,Dennis Wells,Unknown Customer,Unknown,N/A,Especially Start,Other,27.67,False
+ORD-1022,179D2F6C,P-44,360073.0,2025-12-21,15.0,Kevin Clark,Unknown Customer,Unknown,N/A,Night Far,Other,400.59,False
+ORD-1001,21563FA2,P-45,2973.12,2026-02-02,15.0,Jennifer Griffin,Unknown Customer,Unknown,N/A,Large Task,Clothing,36.24,False
+ORD-1192,1076,P-36,470975.0,2025-09-30,15.0,Amber Baker,Unknown Customer,Unknown,N/A,Opportunity Full,Electronics,238.25,False
+ORD-1186,BFA0B13D,P-28,851.51,2025-01-11,15.0,Patricia Jones,Unknown Customer,Unknown,N/A,President Loss,Electronics,172.17,False
+ORD-1037,E9254759,P-29,197.66,2025-07-08,0.0,Erin Mendoza,Unknown Customer,Unknown,N/A,If Hospital,Electronics,205.73,False
+ORD-1307,24DD3EB2,P-43,182284.0,2025-09-09,0.0,Robert Hogan,Unknown Customer,Unknown,N/A,Culture Hold,Electronics,61.52,False
+ORD-1418,B8BCE022,P-24,57830.0,2025-08-18,0.0,Unknown,Unknown Customer,Unknown,N/A,Charge At,Other,323.49,False
+ORD-1497,2B04C00C,P-35,267070.0,2025-05-20,5.0,Sherri Ross MD,Unknown Customer,Unknown,N/A,Article Mr,Clothing,247.0,False
+ORD-1052,FD424CB1,P-34,3171.5,2026-03-14,0.0,Amanda Sanchez,Unknown Customer,Unknown,N/A,Agent Protect,Electronics,23.25,False
+ORD-1402,C2CD06B9,P-27,271997.0,2025-04-09,10.0,Frank Norris,Unknown Customer,Unknown,N/A,Company Tonight,Electronics,23.34,False
+ORD-1078,1734,P-22,199.05,2025-11-18,0.0,Tyler King,Unknown Customer,Unknown,N/A,Explain Matter,Other,123.05,False
+ORD-1470,70ACB041,P-31,232972.0,2025-08-15,5.0,James Smith,Unknown Customer,Unknown,N/A,Individual Coach,Other,231.89,False
+ORD-1116,9D0A5ACD,P-27,194628.0,2025-12-06,0.0,Joshua Little,Unknown Customer,Unknown,N/A,Company Tonight,Electronics,23.34,False
+ORD-1301,BB923699,P-38,1108.88,2025-08-30,0.0,Robert Fernandez,Unknown Customer,Unknown,N/A,Reality Question,Clothing,12.11,False
+ORD-1289,12DC84BB,P-50,3725.9,2025-05-12,10.0,Jacob Miller,Unknown Customer,Unknown,N/A,Election Nation,Clothing,383.29,False
+ORD-1265,1168,P-11,162008.0,2026-02-08,10.0,Frank Dorsey,Unknown Customer,Unknown,N/A,Rise Population,Home,44.83,False
+ORD-1468,E161C859,P-47,324322.0,2025-08-10,5.0,Charles Patterson,Unknown Customer,Unknown,N/A,Word Imagine,Sports,165.5,False
+ORD-1476,1054,P-26,2515.02,2025-04-24,0.0,Robert Rodriguez,Michele Guerrero,"58030 Jeremy Mount Suite 204, Romeroview, Co 86713",8335.0,However Step,Sports,483.45,False
+ORD-1016,9991ED36,P-23,4312.38,2026-02-25,5.0,Christine Chavez,Unknown Customer,Unknown,N/A,Foot Into,Sports,36.18,False
+ORD-1325,57CAA568,P-30,353947.0,2025-08-08,10.0,Corey Torres,Unknown Customer,Unknown,N/A,Probably Certainly,Clothing,404.52,False
+ORD-1128,1979,P-36,137951.0,2026-02-14,0.0,Ms. Rhonda Gaines,Unknown Customer,Unknown,N/A,Opportunity Full,Electronics,238.25,False
+ORD-1061,F1F8F91D,P-28,1402.77,2025-06-03,0.0,Mike Wilson,Unknown Customer,Unknown,N/A,President Loss,Electronics,172.17,False
+ORD-1294,1383,P-26,232069.0,2026-03-14,0.0,David Martinez,Unknown Customer,Unknown,N/A,However Step,Sports,483.45,False
+ORD-1055,FAB6A99C,P-4,193583.0,2025-05-12,15.0,Jessica Cooper,Unknown Customer,Unknown,N/A,Some Job,Electronics,272.36,False
+ORD-1342,1006,P-27,69608.0,2025-05-29,5.0,Ryan Wiggins,Unknown Customer,Unknown,N/A,Company Tonight,Electronics,23.34,False
+ORD-1321,FDB27B36,P-29,35075.0,2026-03-15,0.0,Jennifer Barry,Unknown Customer,Unknown,N/A,If Hospital,Electronics,205.73,False
+ORD-1440,AFB972F6,P-15,455832.0,2025-01-05,0.0,Danielle Hayes,Unknown Customer,Unknown,N/A,Six Enter,Sports,332.06,False
+ORD-1161,3650761D,P-14,3351.93,2025-11-16,10.0,Elizabeth Lopez,Unknown Customer,Unknown,N/A,Wonder Skin,Clothing,279.47,False
+ORD-1202,57857C6F,P-44,150122.0,2026-01-19,15.0,Jeffery Vang,Unknown Customer,Unknown,N/A,Night Far,Other,400.59,False
+ORD-1278,5459E959,P-35,236580.0,2025-07-14,0.0,Debra Webb,Unknown Customer,Unknown,N/A,Article Mr,Clothing,247.0,False
+ORD-1119,87C91F12,P-41,295305.0,2025-10-09,5.0,Mary Rodriguez,Unknown Customer,Unknown,N/A,Line Economic,Clothing,418.5,False
+ORD-1100,714F4A42,P-25,2853.25,2026-12-02,10.0,Thomas Mcclain,Unknown Customer,Unknown,N/A,Us Plant,Sports,269.3,False
+ORD-1457,1275A443,P-19,438861.0,2025-07-14,15.0,Suzanne Blair PhD,Unknown Customer,Unknown,N/A,Social Anything,Sports,368.99,False
+ORD-1374,4D535C79,P-7,157362.0,2025-12-29,5.0,Jared Espinoza,Unknown Customer,Unknown,N/A,Wear Popular,Other,467.85,False
+ORD-1029,606CB77F,P-44,403651.0,2025-08-07,5.0,Gregory Carroll,Unknown Customer,Unknown,N/A,Night Far,Other,400.59,False
+ORD-1220,82ECC86F,P-36,2567.08,2026-02-22,0.0,William Pruitt,Unknown Customer,Unknown,N/A,Opportunity Full,Electronics,238.25,False
+ORD-1114,0F815653,P-50,4786.86,2025-12-04,0.0,Rodney Smith,Unknown Customer,Unknown,N/A,Election Nation,Clothing,383.29,False
+ORD-1267,80C8ED62,P-29,149379.0,2026-03-03,0.0,Amy Anderson,Unknown Customer,Unknown,N/A,If Hospital,Electronics,205.73,False
+ORD-1035,797CB3B1,P-19,3869.9,2025-08-25,10.0,Emily Moore,Unknown Customer,Unknown,N/A,Social Anything,Sports,368.99,False
+ORD-1481,270BFCFE,P-43,4380.38,2025-03-07,15.0,Jason Walton,Unknown Customer,Unknown,N/A,Culture Hold,Electronics,61.52,False
+ORD-1136,54DE9B50,P-48,28898.0,2025-07-15,15.0,Amy Smith,Unknown Customer,Unknown,N/A,Want Region,Other,275.21,False
+ORD-1060,1803,P-7,249372.0,2026-11-03,5.0,Cesar Parker,Unknown Customer,Unknown,N/A,Wear Popular,Other,467.85,False
+ORD-1012,1946,P-22,391411.0,2026-09-01,5.0,Francisco Craig,Unknown Customer,Unknown,N/A,Explain Matter,Other,123.05,False
+ORD-1406,50B9CFB9,P-5,56318.0,2025-07-31,0.0,Megan Copeland,Unknown Customer,Unknown,N/A,Former Behind,Electronics,195.29,False
+ORD-1155,1440,P-38,3037.24,2025-12-13,0.0,Ana Hughes,Unknown Customer,Unknown,N/A,Reality Question,Clothing,12.11,False
+ORD-1209,140003BB,P-50,483602.0,2025-08-25,5.0,David Krause,Unknown Customer,Unknown,N/A,Election Nation,Clothing,383.29,False
+ORD-1274,999FB9D3,P-28,92561.0,2025-05-31,0.0,Alexander Farmer,Unknown Customer,Unknown,N/A,President Loss,Electronics,172.17,False
+ORD-1448,D7787883,P-19,497.04,2025-04-16,5.0,Thomas Floyd,Unknown Customer,Unknown,N/A,Social Anything,Sports,368.99,False
+ORD-1074,1177,P-39,77282.0,2025-07-14,15.0,Alexa Fuller,Unknown Customer,Unknown,N/A,Skill Find,Electronics,452.81,False
+ORD-1306,24566ED8,P-21,119215.0,2025-08-29,15.0,Kevin Rios,Unknown Customer,Unknown,N/A,Less Realize,Electronics,361.27,False
+ORD-1273,1764,P-26,398588.0,2025-11-19,10.0,Patrick Anderson,John Wilson,"252 Jefferson Land Suite 509, East Douglas, Nm 26709",86641.0,However Step,Sports,483.45,False
+ORD-1239,31F9DCD0,P-45,2018.52,2026-02-16,0.0,Unknown,Unknown Customer,Unknown,N/A,Large Task,Clothing,36.24,False
+ORD-1212,8F38CB89,P-47,57556.0,2025-12-26,15.0,Unknown,Unknown Customer,Unknown,N/A,Word Imagine,Sports,165.5,False
+ORD-1264,09AC53EA,P-6,121437.0,2025-06-04,15.0,Megan Hill,Unknown Customer,Unknown,N/A,Fill Business,Sports,65.0,False
+ORD-1266,D277C83A,P-1,393489.0,2025-12-22,15.0,Austin Mendez,Unknown Customer,Unknown,N/A,School Artist,Other,355.26,False
+ORD-1353,B16B670D,P-21,240422.0,2026-02-02,10.0,Travis Allen,Unknown Customer,Unknown,N/A,Less Realize,Electronics,361.27,False
+ORD-1033,1661,P-29,4048.4,2025-09-24,0.0,Unknown,Unknown Customer,Unknown,N/A,If Hospital,Electronics,205.73,False
+ORD-1415,1061,P-38,478356.0,2025-11-04,15.0,David Boyd,Unknown Customer,Unknown,N/A,Reality Question,Clothing,12.11,False
+ORD-1111,37A5CD7E,P-44,260798.0,2025-09-26,0.0,Lynn Smith,Unknown Customer,Unknown,N/A,Night Far,Other,400.59,False
+ORD-1010,265CEBA8,P-44,410889.0,2026-03-15,0.0,Cynthia Todd,Unknown Customer,Unknown,N/A,Night Far,Other,400.59,False
+ORD-1480,1516,P-30,137146.0,2025-07-01,10.0,Katie Rollins,Unknown Customer,Unknown,N/A,Probably Certainly,Clothing,404.52,False
+ORD-1066,3AC8D3FD,P-35,413933.0,2026-06-02,0.0,Kimberly Campbell,Unknown Customer,Unknown,N/A,Article Mr,Clothing,247.0,False
+ORD-1362,1011,P-11,2487.1,2025-12-08,10.0,Jennifer Salazar,Ana Sloan,"Psc 1760, Box 1548, Apo Ap 50296",65363.0,Rise Population,Home,44.83,False
+ORD-1095,21BA414E,P-29,310086.0,2026-02-23,5.0,Stephanie Larson,Unknown Customer,Unknown,N/A,If Hospital,Electronics,205.73,False
+ORD-1485,E2B4BFC0,P-13,104.5,2025-09-23,15.0,Caleb Houston,Unknown Customer,Unknown,N/A,Technology Decade,Home,325.66,False
+ORD-1109,E9F31352,P-18,140647.0,2025-04-19,5.0,Ronald Ray,Unknown Customer,Unknown,N/A,Reflect Brother,Home,245.82,False
+ORD-1053,0F5B474D,P-22,206411.0,2025-08-30,0.0,Unknown,Unknown Customer,Unknown,N/A,Explain Matter,Other,123.05,False
+ORD-1140,A5C69FD9,P-4,38446.0,2025-05-17,5.0,Melissa Lara,Unknown Customer,Unknown,N/A,Some Job,Electronics,272.36,False
+ORD-1086,9C88F2EB,P-11,702.81,2025-05-31,0.0,Daniel Garcia,Unknown Customer,Unknown,N/A,Rise Population,Home,44.83,False
+ORD-1450,DB1BEEDC,P-27,132804.0,2025-06-27,5.0,Angela Acosta,Unknown Customer,Unknown,N/A,Company Tonight,Electronics,23.34,False
+ORD-1316,1385,P-10,81961.0,2025-06-28,5.0,Amanda Hudson,Unknown Customer,Unknown,N/A,Data Despite,Electronics,185.85,False
+ORD-1162,AD64B3A1,P-49,244486.0,2025-08-13,10.0,Monica Smith,Unknown Customer,Unknown,N/A,It Physical,Home,419.03,False
+ORD-1417,1396,P-43,300672.0,2025-12-17,0.0,Emily Watts,Jeffrey Little,"78580 Isaac Pine Suite 800, North Madelineside, Mn 31100",52684.0,Culture Hold,Electronics,61.52,False
+ORD-1417,1396,P-43,300672.0,2025-12-17,0.0,Emily Watts,Steven Lewis,"10608 Andrea Keys, East Melissa, Me 41128",N/A,Culture Hold,Electronics,61.52,False
+ORD-1200,946E0E08,P-49,417429.0,2025-07-24,5.0,Alexis Nelson,Unknown Customer,Unknown,N/A,It Physical,Home,419.03,False
+ORD-1359,0033D1A3,P-21,356225.0,2025-10-11,0.0,Bridget Bell,Unknown Customer,Unknown,N/A,Less Realize,Electronics,361.27,False
+ORD-1279,558CCFC4,P-16,76133.0,2025-12-17,0.0,Diana Rodriguez,Unknown Customer,Unknown,N/A,Kitchen Begin,Home,349.46,False
+ORD-1335,816029ED,P-22,1823.08,2025-10-21,0.0,James Gomez,Unknown Customer,Unknown,N/A,Explain Matter,Other,123.05,False
+ORD-1442,1046,P-42,3857.4,2025-10-06,0.0,Laura Garrison,Unknown Customer,Unknown,N/A,Human Mind,Electronics,409.81,False
+ORD-1330,83FD0F75,P-18,4294.98,2026-02-23,0.0,Laura Cordova,Unknown Customer,Unknown,N/A,Reflect Brother,Home,245.82,False
+ORD-1068,D286C40F,P-32,1802.66,2026-03-25,15.0,Unknown,Unknown Customer,Unknown,N/A,Actually Card,Other,78.73,False
+ORD-1250,1951,P-24,439482.0,2025-08-05,0.0,James Hawkins,Unknown Customer,Unknown,N/A,Charge At,Other,323.49,False
+ORD-1087,1865,P-28,3228.09,2026-02-21,0.0,Joseph Palmer,Unknown Customer,Unknown,N/A,President Loss,Electronics,172.17,False
+ORD-1401,51C7957D,P-19,212081.0,2026-02-21,15.0,Kenneth Graham,Unknown Customer,Unknown,N/A,Social Anything,Sports,368.99,False
+ORD-1243,88D34CE5,P-24,11096.0,2026-03-21,15.0,Stephen Thomas,Unknown Customer,Unknown,N/A,Charge At,Other,323.49,False
+ORD-1379,070134A7,P-2,46787.0,2025-05-22,5.0,Kimberly Jefferson,Unknown Customer,Unknown,N/A,Hard Series,Sports,241.68,False
+ORD-1176,3DEA36EC,P-43,191196.0,2025-03-05,10.0,Alexis English,Unknown Customer,Unknown,N/A,Culture Hold,Electronics,61.52,False
+ORD-1292,B4759D74,P-33,3369.9,2025-07-08,0.0,James Conley,Unknown Customer,Unknown,N/A,Season Station,Other,120.33,False
+ORD-1134,7BFC2245,P-17,1138.95,2025-06-27,0.0,Jessica Garcia,Unknown Customer,Unknown,N/A,Surface Study,Electronics,317.16,False
+ORD-1271,E2FE28F9,P-21,3251.31,2025-05-03,15.0,Rebecca Miller,Unknown Customer,Unknown,N/A,Less Realize,Electronics,361.27,False
+ORD-1036,2CE29B25,P-18,3348.2,2025-08-31,0.0,Perry Greene,Unknown Customer,Unknown,N/A,Reflect Brother,Home,245.82,False
+ORD-1172,1389,P-7,1801.31,2026-01-03,0.0,Shannon Newman,Unknown Customer,Unknown,N/A,Wear Popular,Other,467.85,False
+ORD-1217,99B8DD67,P-14,269339.0,2025-04-29,0.0,Juan Green,Unknown Customer,Unknown,N/A,Wonder Skin,Clothing,279.47,False
+ORD-1386,F216BBAB,P-16,4248.21,2025-08-19,0.0,Alisha Holland,Unknown Customer,Unknown,N/A,Kitchen Begin,Home,349.46,False
+ORD-1059,9D12049B,P-25,626.74,2026-03-23,0.0,Daniel Harris,Unknown Customer,Unknown,N/A,Us Plant,Sports,269.3,False
+ORD-1453,1955,P-20,258176.0,2025-01-06,5.0,Troy Garcia PhD,Unknown Customer,Unknown,N/A,Car Decision,Clothing,22.67,False
+ORD-1253,1848,P-19,169540.0,2026-03-15,10.0,Stacy Tucker,Unknown Customer,Unknown,N/A,Social Anything,Sports,368.99,False
+ORD-1179,9DFD4FAF,P-7,414575.0,2025-10-11,5.0,Chad James,Unknown Customer,Unknown,N/A,Wear Popular,Other,467.85,False
+ORD-1051,EFD5FB97,P-29,50756.0,2025-06-10,5.0,Kathleen Morrow,Unknown Customer,Unknown,N/A,If Hospital,Electronics,205.73,False
+ORD-1309,E34DAB95,P-45,58093.0,2025-05-11,5.0,Stacie Bradley,Unknown Customer,Unknown,N/A,Large Task,Clothing,36.24,False
+ORD-1019,E8C64095,P-32,589.44,2026-01-25,10.0,James Williams,Unknown Customer,Unknown,N/A,Actually Card,Other,78.73,False
+ORD-1411,A2A928AE,P-47,3360.54,2025-05-01,10.0,Crystal Jackson,Unknown Customer,Unknown,N/A,Word Imagine,Sports,165.5,False
+ORD-1208,1366,P-50,1046.1,2025-11-05,5.0,Thomas Gross,Unknown Customer,Unknown,N/A,Election Nation,Clothing,383.29,False
+ORD-1465,1940,P-7,2626.68,2025-06-22,10.0,Michael Byrd,Unknown Customer,Unknown,N/A,Wear Popular,Other,467.85,False
+ORD-1235,1009,P-30,450704.0,2025-11-04,10.0,Molly Hicks,Unknown Customer,Unknown,N/A,Probably Certainly,Clothing,404.52,False
+ORD-1245,8A830F84,P-9,32487.0,2025-06-05,0.0,Priscilla Hines,Unknown Customer,Unknown,N/A,Much Music,Home,203.3,False
+ORD-1190,EDE0B93E,P-25,2049.76,2025-07-04,10.0,Richard Jordan,Unknown Customer,Unknown,N/A,Us Plant,Sports,269.3,False
+ORD-1195,C2ECDA46,P-25,188447.0,2026-02-22,10.0,Kelly Bell,Unknown Customer,Unknown,N/A,Us Plant,Sports,269.3,False
+ORD-1221,AF36D2FA,P-39,1259.34,2026-01-24,0.0,Angela Larson,Unknown Customer,Unknown,N/A,Skill Find,Electronics,452.81,False
+ORD-1057,1904,P-45,452060.0,2025-05-24,5.0,Ashley Cooper,Marc Davis,"Usnv Mclean, Fpo Ae 33323",88414.0,Large Task,Clothing,36.24,False
+ORD-1000,67DD6D62,P-25,424654.0,2025-11-03,5.0,Linda Smith,Unknown Customer,Unknown,N/A,Us Plant,Sports,269.3,False
+ORD-1104,CADE14F9,P-14,383907.0,2026-01-30,15.0,Valerie Palmer,Unknown Customer,Unknown,N/A,Wonder Skin,Clothing,279.47,False
+ORD-1108,4D8D4871,P-39,4855.76,2025-04-07,0.0,Jane Edwards,Unknown Customer,Unknown,N/A,Skill Find,Electronics,452.81,False
+ORD-1063,BB490E3D,P-25,403.21,2025-04-21,10.0,Henry Allison,Unknown Customer,Unknown,N/A,Us Plant,Sports,269.3,False
+ORD-1380,76B76F62,P-25,119560.0,2025-04-25,0.0,Eric Lopez,Unknown Customer,Unknown,N/A,Us Plant,Sports,269.3,False
+ORD-1201,12765D78,P-22,2793.58,2025-07-20,15.0,Miss Megan Watts,Unknown Customer,Unknown,N/A,Explain Matter,Other,123.05,False
+ORD-1048,FACD4661,P-25,142789.0,2026-04-03,5.0,James White,Unknown Customer,Unknown,N/A,Us Plant,Sports,269.3,False
+ORD-1153,4BA51E90,P-28,345466.0,2025-05-19,15.0,Victoria Black,Unknown Customer,Unknown,N/A,President Loss,Electronics,172.17,False
+ORD-1165,97F417A5,P-49,176767.0,2026-01-01,15.0,Robert Holloway,Unknown Customer,Unknown,N/A,It Physical,Home,419.03,False
+ORD-1354,1683,P-8,2332.32,2025-08-18,10.0,Carolyn Gomez,Unknown Customer,Unknown,N/A,Still Get,Home,170.05,False
+ORD-1050,686A72BB,P-42,1683.1,2025-09-23,15.0,Brandon Gordon,Unknown Customer,Unknown,N/A,Human Mind,Electronics,409.81,False
+ORD-1132,ADD78E51,P-47,4571.73,2025-12-14,10.0,Jonathan Parker,Unknown Customer,Unknown,N/A,Word Imagine,Sports,165.5,False
+ORD-1034,1034,P-29,299295.0,2025-05-25,15.0,Gregory White,Unknown Customer,Unknown,N/A,If Hospital,Electronics,205.73,False
+ORD-1478,70C5D9C2,P-31,2392.47,2025-11-05,0.0,Carlos Anthony,Unknown Customer,Unknown,N/A,Individual Coach,Other,231.89,False
+ORD-1236,1946,P-37,217145.0,2025-12-13,15.0,Erica Pham,Unknown Customer,Unknown,N/A,Especially Start,Other,27.67,False
+ORD-1317,1198,P-21,2434.45,2026-01-18,5.0,Amber Perry,Unknown Customer,Unknown,N/A,Less Realize,Electronics,361.27,False
+ORD-1207,1332,P-11,400860.0,2025-04-09,0.0,Daniel Green,Melissa Green,"266 Moore Summit Apt. 478, Lake Brandystad, Vt 56234",61236.0,Rise Population,Home,44.83,False
+ORD-1211,1562,P-1,413128.0,2026-02-01,0.0,Robert Ray,Unknown Customer,Unknown,N/A,School Artist,Other,355.26,False
+ORD-1229,640A35B1,P-1,3796.45,2025-09-20,5.0,Joan Duncan,Unknown Customer,Unknown,N/A,School Artist,Other,355.26,False
+ORD-1263,1BF04CDF,P-26,3349.59,2025-10-04,5.0,Unknown,Unknown Customer,Unknown,N/A,However Step,Sports,483.45,False
+ORD-1463,6B218775,P-33,720.85,2025-03-11,0.0,Danielle Cole,Unknown Customer,Unknown,N/A,Season Station,Other,120.33,False
+ORD-1412,1359,P-35,141261.0,2025-08-17,10.0,Allison Stanley,Unknown Customer,Unknown,N/A,Article Mr,Clothing,247.0,False
+ORD-1414,D9EF01A0,P-37,51774.0,2025-10-04,15.0,Ms. April Bush,Unknown Customer,Unknown,N/A,Especially Start,Other,27.67,False
+ORD-1254,1763,P-5,119760.0,2025-10-04,0.0,Diana Knight,Unknown Customer,Unknown,N/A,Former Behind,Electronics,195.29,False
+ORD-1261,1921,P-37,958.49,2025-11-26,0.0,Angel Garrett,Unknown Customer,Unknown,N/A,Especially Start,Other,27.67,False
+ORD-1143,1483,P-34,179359.0,2025-08-28,5.0,Francisco Rivera,Unknown Customer,Unknown,N/A,Agent Protect,Electronics,23.25,False
+ORD-1432,4A56B87F,P-12,407055.0,2026-01-24,0.0,Larry Gentry,Unknown Customer,Unknown,N/A,Case Your,Sports,381.42,False
+ORD-1157,BC59E4EE,P-6,472671.0,2026-08-03,10.0,Unknown,Unknown Customer,Unknown,N/A,Fill Business,Sports,65.0,False
+ORD-1376,9EF60885,P-9,23124.0,2025-10-14,15.0,Kenneth Knight,Unknown Customer,Unknown,N/A,Much Music,Home,203.3,False
+ORD-1163,0BC1918D,P-23,4877.12,2026-03-07,10.0,Lauren Lopez,Unknown Customer,Unknown,N/A,Foot Into,Sports,36.18,False
+ORD-1142,3F37A5E7,P-33,200440.0,2025-12-29,0.0,Corey Elliott,Unknown Customer,Unknown,N/A,Season Station,Other,120.33,False
+ORD-1193,F729D963,P-7,9265.0,2025-05-25,5.0,Lisa Johnson,Unknown Customer,Unknown,N/A,Wear Popular,Other,467.85,False
+ORD-1113,9620A006,P-41,412104.0,2025-10-17,5.0,Unknown,Unknown Customer,Unknown,N/A,Line Economic,Clothing,418.5,False
+ORD-1084,1893,P-39,2121.46,2026-01-21,5.0,Mary Carter,Unknown Customer,Unknown,N/A,Skill Find,Electronics,452.81,False
+ORD-1492,1145,P-46,1406.33,2025-10-18,15.0,Ronald Flores,Unknown Customer,Unknown,N/A,Population End,Clothing,215.97,False
+ORD-1378,1781,P-14,3131.32,2025-09-15,0.0,Eugene Chapman,Unknown Customer,Unknown,N/A,Wonder Skin,Clothing,279.47,False
+ORD-1090,16D38E7B,P-40,300307.0,2025-11-18,0.0,Brenda Cook,Unknown Customer,Unknown,N/A,Player Sense,Electronics,230.81,False
+ORD-1425,1935,P-31,4837.25,2025-05-08,15.0,James Rosales,Unknown Customer,Unknown,N/A,Individual Coach,Other,231.89,False
+ORD-1191,1653,P-43,467018.0,2025-06-14,0.0,Michael Valdez,Unknown Customer,Unknown,N/A,Culture Hold,Electronics,61.52,False
+ORD-1484,1749,P-32,408196.0,2025-04-08,15.0,Kevin Williams,Unknown Customer,Unknown,N/A,Actually Card,Other,78.73,False
+ORD-1110,D80625C4,P-31,4337.84,2026-12-01,0.0,Victoria Smith,Unknown Customer,Unknown,N/A,Individual Coach,Other,231.89,False
+ORD-1210,1542,P-47,138096.0,2025-05-02,15.0,Jennifer Miller,Unknown Customer,Unknown,N/A,Word Imagine,Sports,165.5,False
+ORD-1099,1F573318,P-44,1914.53,2026-03-01,5.0,Robin Golden,Unknown Customer,Unknown,N/A,Night Far,Other,400.59,False
+ORD-1495,F7F40A74,P-34,679.12,2025-09-03,15.0,Jeffrey Parker,Unknown Customer,Unknown,N/A,Agent Protect,Electronics,23.25,False
+ORD-1014,1896,P-13,4186.51,2025-12-24,5.0,Maria Casey,Unknown Customer,Unknown,N/A,Technology Decade,Home,325.66,False
+ORD-1148,1513,P-33,461.86,2025-06-29,0.0,Sheryl Allen,Unknown Customer,Unknown,N/A,Season Station,Other,120.33,False
+ORD-1089,EEC01D7B,P-6,29028.0,2025-05-17,10.0,Angela Clark,Unknown Customer,Unknown,N/A,Fill Business,Sports,65.0,False
+ORD-1056,1694,P-38,243830.0,2026-01-09,0.0,Virginia Wallace,Unknown Customer,Unknown,N/A,Reality Question,Clothing,12.11,False
+ORD-1064,763CB7FE,P-18,3667.35,2025-05-07,15.0,Michael Burns,Unknown Customer,Unknown,N/A,Reflect Brother,Home,245.82,False
+ORD-1383,1958,P-24,227893.0,2025-04-17,0.0,Katherine Orr,Unknown Customer,Unknown,N/A,Charge At,Other,323.49,False
+ORD-1062,1253,P-10,493.09,2026-03-11,5.0,Brandon Martinez,Unknown Customer,Unknown,N/A,Data Despite,Electronics,185.85,False
+ORD-1409,EA1438E7,P-4,425842.0,2025-06-16,0.0,Alexander Craig,Unknown Customer,Unknown,N/A,Some Job,Electronics,272.36,False
+ORD-1394,99CE7F94,P-3,918.59,2025-09-07,0.0,James Green,Unknown Customer,Unknown,N/A,Buy Agency,Sports,422.8,False
+ORD-1204,8C0E8030,P-42,187337.0,2025-07-05,0.0,Kimberly Flores,Unknown Customer,Unknown,N/A,Human Mind,Electronics,409.81,False
+ORD-1486,BB49497E,P-39,77566.0,2025-10-22,0.0,Allison Wong,Unknown Customer,Unknown,N/A,Skill Find,Electronics,452.81,False
+ORD-1475,E39804E1,P-5,5648.0,2025-12-23,0.0,Andrew Chambers,Unknown Customer,Unknown,N/A,Former Behind,Electronics,195.29,False
+ORD-1133,1985,P-17,20090.0,2025-08-10,15.0,Holly Garcia,Unknown Customer,Unknown,N/A,Surface Study,Electronics,317.16,False
+ORD-1469,1599,P-28,317758.0,2025-07-23,10.0,Matthew Edwards,Unknown Customer,Unknown,N/A,President Loss,Electronics,172.17,False
+ORD-1312,C72B0E4A,P-5,228253.0,2026-01-16,15.0,Mark Ellison,Unknown Customer,Unknown,N/A,Former Behind,Electronics,195.29,False
+ORD-1299,1871,P-8,235798.0,2026-03-02,0.0,Carol Evans,Unknown Customer,Unknown,N/A,Still Get,Home,170.05,False
+ORD-1228,FEE765D5,P-23,166888.0,2025-08-02,5.0,Victoria Richards,Unknown Customer,Unknown,N/A,Foot Into,Sports,36.18,False
+ORD-1326,A7034B0D,P-7,337743.0,2025-12-13,10.0,Eugene Wilson,Unknown Customer,Unknown,N/A,Wear Popular,Other,467.85,False
+ORD-1419,2E180CEB,P-44,3217.07,2026-03-16,10.0,Unknown,Unknown Customer,Unknown,N/A,Night Far,Other,400.59,False
+ORD-1365,1547,P-41,392664.0,2025-07-15,5.0,Mark Erickson,Unknown Customer,Unknown,N/A,Line Economic,Clothing,418.5,False
